@@ -1,0 +1,22 @@
+{
+  "name": "open-wizard-landing-page",
+  "scripts": {
+    "watch": "tailwindcss -i ./stylesheets/application.tailwind.css -o ./stylesheets/application.css --watch",
+    "build": "tailwindcss -i ./stylesheets/application.tailwind.css -o ./stylesheets/application.css",
+    "dev": "npx http-server . --no-cache -c-1 -p 3000",
+    "start": "npm run serve & npm run watch",
+    "deploy": "npm run build && git add stylesheets/application.css && git commit -m 'Built application.css and deployed' && git push"
+  },
+  "devDependencies": {
+    "@angular-eslint/template-parser": "^20.4.0",
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0",
+    "eslint-plugin-tailwindcss": "^3.18.2",
+    "globals": "^16.4.0",
+    "http-server": "^14.1.1",
+    "jiti": "^2.6.1",
+    "prettier": "^3.6.2",
+    "tailwindcss": "^3.4.18",
+    "typescript-eslint": "^8.46.1"
+  }
+}
